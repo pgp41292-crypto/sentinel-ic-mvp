@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background-color: theme("colors.paper");
+  color: theme("colors.ink");
+}
+
+.risk-pill {
+  @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold;
+}
+
+.risk-high {
+  @apply bg-red-100 text-red-800;
+}
+.risk-medium {
+  @apply bg-amber-100 text-amber-800;
+}
+.risk-low {
+  @apply bg-emerald-100 text-emerald-800;
+}
+
+.card {
+  @apply rounded-lg border border-slate-200 bg-white shadow-sm;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-md border px-3 py-1.5 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-primary {
+  @apply btn border-slate-900 bg-slate-900 text-white hover:bg-slate-700;
+}
+
+.btn-secondary {
+  @apply btn border-slate-300 bg-white text-slate-800 hover:bg-slate-50;
+}
+
+.btn-danger {
+  @apply btn border-red-700 bg-red-700 text-white hover:bg-red-600;
+}
